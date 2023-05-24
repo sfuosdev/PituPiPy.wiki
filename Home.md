@@ -1,5 +1,3 @@
-Welcome to the python-p2p-chat-n-file-transfer wiki!
-
 항상 작업 시작 전에 `git pull origin main` 명령어를 입력해주세요!
 
 Branching Convention  
