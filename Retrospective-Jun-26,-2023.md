@@ -21,12 +21,12 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|||
-|Jusung Park|||
-|Jooyoung Lee|||
+|Jiin Kim|test environment 작업중||
+|Jusung Park|p2p tracker req/res 작업중||
+|Jooyoung Lee|client messaging to local file||
 |ka2ch|||
-|SHKim331|||
-|Nayeong Lee||||
+|SHKim331|file transfer module 작업중|||
+|Nayeong Lee|message encrypter 작업중|||
 
 
 ***
@@ -42,5 +42,5 @@
 ### Iteration Checklist
 
 + [X] Use Discord for PR, Q&A, Communication
-+ [ ] Create Pull Requests for assigned tasks by the end of the iteration
++ [X] Create Pull Requests for assigned tasks by the end of the iteration
 + [ ] At least one UT/Integration test should cover each module/function
