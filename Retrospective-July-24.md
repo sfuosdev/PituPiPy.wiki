@@ -13,7 +13,7 @@
 
 |Demo||
 |--|--|
-|[@Pentaminum](https://github.com/Pentaminum)||
+|[]||
 
 
 ***
@@ -21,8 +21,8 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|||
-|Jusung Park|||
+|Jiin Kim|테스트 환경 추가 중||
+|Jusung Park||message encryption 수정||
 |Jooyoung Lee|||
 |ka2ch|||
 |SHKim331|||
