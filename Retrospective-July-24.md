@@ -23,10 +23,10 @@
 |--|--|--|
 |Jiin Kim|테스트 환경 추가 중||
 |Jusung Park||message encryption 수정||
-|Jooyoung Lee|||
+|Jooyoung Lee|command prompt 입력 line에 고정||
 |ka2ch|||
-|SHKim331|||
-|Nayeong Lee||||
+|SHKim331|file transfer 작업 중||
+|Nayeong Lee|whisper 테스트 중||
 
 
 ***
