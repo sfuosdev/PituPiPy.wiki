@@ -21,12 +21,12 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|||
-|Jusung Park||||
+|Jiin Kim||Merge 후 테스트로 미연에 방지 못함|
+|Jusung Park|encryption messaging 작업중|encrpytion 모듈 의존성 관계 구상|
 |Jooyoung Lee|||
 |ka2ch|||
-|SHKim331|||
-|Nayeong Lee|||
+|SHKim331|file transfer 모듈 추가|port 할당 문제|
+|Nayeong Lee|whisper 명령어 추가||
 
 
 ***
