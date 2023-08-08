@@ -42,5 +42,5 @@
 ### Iteration Checklist
 
 + [X] Use Discord for PR, Q&A, Communication
-+ [] Create Pull Requests for assigned tasks by the end of the iteration
++ [X] Create Pull Requests for assigned tasks by the end of the iteration
 + [] At least one UT/Integration test should cover each module/function
