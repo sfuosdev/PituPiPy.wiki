@@ -21,12 +21,12 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|file_server, message_encrypter draft 추가||
-|Jusung Park|Tracker client 연결 정보 제공|소스 코드 읽기, 파이썬 스레드에 시간이 소요됨|
-|Jooyoung Lee|Client CLI 인자||
+|Jiin Kim|||
+|Jusung Park|Added /status cmd listing peer information within a network|was lack of domain knowledge in python threading|
+|Jooyoung Lee|Added argument parsing in Client CLI.||
 |ka2ch|||
 |SHKim331|||
-|Nayeong Lee|pytest unit test 예제|||
+|Nayeong Lee|Wrote pytest unit test examples|||
 
 
 ***
