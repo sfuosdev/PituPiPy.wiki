@@ -21,12 +21,11 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|테스트 환경 추가 중||
-|Jusung Park||message encryption 수정||
-|Jooyoung Lee|command prompt 입력 line에 고정||
-|ka2ch|||
-|SHKim331|file transfer 작업 중||
-|Nayeong Lee|whisper 테스트 중||
+|Jiin Kim|Examining Pytest for test environment setup||
+|Jusung Park||Fixed exhaustive dependencies in the message encryption module||
+|Jooyoung Lee|working on the CLI||
+|SHKim331||file server module required more time than initially expected.|
+|Nayeong Lee||private messaging feature needs more time to finish.|
 
 
 ***
