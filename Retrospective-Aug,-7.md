@@ -21,12 +21,12 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim||Merge 후 테스트로 미연에 방지 못함|
-|Jusung Park|encryption messaging 작업중|encrpytion 모듈 의존성 관계 구상|
+|Jiin Kim||Found a bug but it was after the PR merged. Should be more careful on PR code review.|
+|Jusung Park|working on encrypted messaging protocol.|encryption module has exhaustive dependencies with the main module.|
 |Jooyoung Lee|||
 |ka2ch|||
-|SHKim331|file transfer 모듈 추가|port 할당 문제|
-|Nayeong Lee|whisper 명령어 추가||
+|SHKim331|working on file server module.||
+|Nayeong Lee|working on private messaging feature.||
 
 
 ***
