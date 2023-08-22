@@ -3,9 +3,8 @@
 |[@jiin-kim109](https://github.com/jiin-kim109)|
 |[@Pentaminum](https://github.com/Pentaminum)|
 |[@jylee2033](https://github.com/jylee2033)|
-|[@ka2ch](https://github.com/ka2ch)|
+|[@laurenlee0307](https://github.com/)|
 |[@SHKim331](https://github.com/SHKim331)|
-|[@](https://github.com/)|
 
 
 ***
