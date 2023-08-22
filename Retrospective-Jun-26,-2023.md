@@ -21,12 +21,12 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|test environment 작업중||
-|Jusung Park|p2p tracker req/res 작업중||
-|Jooyoung Lee|client messaging to local file||
+|Jiin Kim|||
+|Jusung Park|modified tracker req/res response in api format||
+|Jooyoung Lee|CLI logging feature in a local file||
 |ka2ch|||
-|SHKim331|file transfer module 작업중|||
-|Nayeong Lee|message encrypter 작업중|||
+|SHKim331|working on file transfer module|||
+|Nayeong Lee|working on message encrypter module|||
 
 
 ***
