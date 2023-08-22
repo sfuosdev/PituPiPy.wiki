@@ -23,7 +23,6 @@
 |Jiin Kim||Found a bug but it was after the PR merged. Should be more careful on PR code review.|
 |Jusung Park|working on encrypted messaging protocol.|encryption module has exhaustive dependencies with the main module.|
 |Jooyoung Lee|||
-|ka2ch|||
 |SHKim331|working on file server module.||
 |Nayeong Lee|working on private messaging feature.||
 
