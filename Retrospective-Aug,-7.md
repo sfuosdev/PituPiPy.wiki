@@ -4,7 +4,7 @@
 |[@Pentaminum](https://github.com/Pentaminum)|
 |[@jylee2033](https://github.com/jylee2033)|
 |[@SHKim331](https://github.com/SHKim331)|
-|[@](https://github.com/)|
+|[@laurenlee0307](https://github.com/)|
 
 
 ***
